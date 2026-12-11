@@ -1,0 +1,25 @@
+standard: SNI 8664:2024 Madu
+categories:
+  madu_budidaya:
+    max_moisture_pct: 22.0
+    min_diastase_dn: 3.0
+    max_hmf_mg_kg: 50.0
+    max_sucrose_pct: 5.0
+  madu_hutan:
+    max_moisture_pct: 22.0
+    min_diastase_dn: 3.0
+    max_hmf_mg_kg: 50.0
+    max_sucrose_pct: 5.0
+  madu_lebah_tanpa_sengat:
+    max_moisture_pct: 27.5
+    min_diastase_dn: 1.0
+    max_hmf_mg_kg: 40.0
+    max_sucrose_pct: 5.0
+    trehalulosa_tested: true
+forbidden_residues:
+- chloramphenicol
+heavy_metals:
+- Pb
+- Cd
+- Hg
+- As

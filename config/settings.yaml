@@ -1,0 +1,36 @@
+agent_id: 69
+agent_code: CARYE-SBHP-NPEAEA
+version: 1.0.0
+geography: Indonesia (Rural and Peri-Urban)
+operating_model: zero_cost_digital_commons
+synthetic_first: true
+fictional_communities_count: 12
+dataset_targets:
+  rural_communities: 12
+  aggregate_youth_segments: 600
+  aggregate_beekeeper_segments: 400
+  apiculture_opportunity_profiles: 200
+  bee_species_profiles: 100
+  apiculture_system_scenarios: 200
+  apiary_site_suitability_scenarios: 150
+  hive_design_scenarios: 200
+  colony_management_scenarios: 200
+  bee_health_observation_scenarios: 200
+  biosecurity_scenarios: 150
+  forage_calendar_scenarios: 200
+  honey_harvest_scenarios: 200
+  honey_quality_scenarios: 250
+  hive_product_scenarios: 150
+  equipment_service_scenarios: 200
+  pesticide_exposure_scenarios: 150
+  product_handling_scenarios: 200
+  apiculture_enterprise_scenarios: 250
+  youth_apiculture_employment_profiles: 400
+  community_apiary_infrastructure_scenarios: 150
+  market_customer_scenarios: 200
+  pollinator_ecology_scenarios: 200
+  regulatory_instruments: 150
+  regulatory_provisions: 300
+  evidence_records: 300
+  policy_interventions: 200
+  evaluation_indicators: 150

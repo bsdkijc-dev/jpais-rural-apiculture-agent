@@ -1,0 +1,49 @@
+species:
+- id: SP-01
+  scientific_name: Heterotrigona itama
+  group: stingless
+  native_status: native_sumatra_kalimantan
+  sting_risk: none
+  women_youth_inclusion: high
+- id: SP-02
+  scientific_name: Tetragonula laeviceps
+  group: stingless
+  native_status: native_widespread
+  sting_risk: none
+  women_youth_inclusion: high
+- id: SP-03
+  scientific_name: Tetragonula biroi
+  group: stingless
+  native_status: native_sulawesi_endemic
+  sting_risk: none
+  women_youth_inclusion: high
+- id: SP-04
+  scientific_name: Tetragonula clypearis
+  group: stingless
+  native_status: native_eastern_indonesia
+  sting_risk: none
+  women_youth_inclusion: high
+- id: SP-05
+  scientific_name: Lepidotrigona terminata
+  group: stingless
+  native_status: native_sundaland
+  sting_risk: none
+  women_youth_inclusion: high
+- id: SP-06
+  scientific_name: Apis cerana
+  group: stinging_native
+  native_status: native_indonesia
+  sting_risk: moderate
+  women_youth_inclusion: medium_with_ppe
+- id: SP-07
+  scientific_name: Apis dorsata
+  group: stinging_wild_forest
+  native_status: native_indonesia
+  sting_risk: high_wild_only
+  women_youth_inclusion: specialized_tikung_rafter
+- id: SP-08
+  scientific_name: Apis mellifera
+  group: stinging_introduced
+  native_status: introduced_requires_assessment
+  sting_risk: moderate_high
+  women_youth_inclusion: medium_with_ppe

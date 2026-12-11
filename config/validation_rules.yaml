@@ -1,0 +1,22 @@
+evidence_types:
+- Synthetic
+- Official published information
+- Verified field observation
+- Laboratory result
+- Modelled estimate
+- Scenario assumption
+- Expert-validated information
+bee_health_tiers:
+- Beekeeper observation
+- Preliminary warning
+- Suspected health problem
+- Expert assessment
+- Laboratory-confirmed diagnosis
+blocking_domains:
+- legal_compliance
+- colony_welfare
+- biodiversity
+- food_safety
+- labour_exploitation
+- privacy
+- public_health

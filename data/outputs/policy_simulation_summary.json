@@ -1,0 +1,64 @@
+{
+  "total_synthetic_youth_profiles": 400,
+  "median_synthetic_monthly_wage_idr": 2850000.0,
+  "landless_accessible_share_pct": 100.0,
+  "mean_producer_share_retail_pct": 68.54,
+  "scenarios": {
+    "A": {
+      "title": "Affordable Community Beekeeping",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 24.0,
+      "mean_projected_income_delta_pct": 28.69,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "B": {
+      "title": "Stingless Bee Enterprise Development",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 28.64,
+      "mean_projected_income_delta_pct": 29.28,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "C": {
+      "title": "Democratised Honey Quality Access",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 27.68,
+      "mean_projected_income_delta_pct": 29.59,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "D": {
+      "title": "Colony Health & Survival",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 26.8,
+      "mean_projected_income_delta_pct": 31.73,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "E": {
+      "title": "Seasonal Forage Shortage",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 25.08,
+      "mean_projected_income_delta_pct": 28.17,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "F": {
+      "title": "Pesticide Exposure Risk",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 29.08,
+      "mean_projected_income_delta_pct": 30.64,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "G": {
+      "title": "Youth Apiculture Services",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 31.64,
+      "mean_projected_income_delta_pct": 29.12,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    },
+    "H": {
+      "title": "Biodiversity-Compatible Apiculture",
+      "simulation_runs": 25,
+      "mean_projected_jobs_delta": 26.72,
+      "mean_projected_income_delta_pct": 27.68,
+      "provenance": "Modelled estimate on Synthetic data (not proven causal impact)"
+    }
+  }
+}

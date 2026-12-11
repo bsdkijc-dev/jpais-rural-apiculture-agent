@@ -1,0 +1,124 @@
+{
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "community_id": {
+      "title": "Community Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "apiary_id": {
+      "title": "Apiary Id",
+      "type": "string"
+    },
+    "hive_id": {
+      "title": "Hive Id",
+      "type": "string"
+    },
+    "bee_species_id": {
+      "title": "Bee Species Id",
+      "type": "string"
+    },
+    "product_batch_id": {
+      "title": "Product Batch Id",
+      "type": "string"
+    },
+    "source_type": {
+      "default": "Synthetic",
+      "enum": [
+        "Synthetic",
+        "Official published information",
+        "Verified field observation",
+        "Laboratory result",
+        "Modelled estimate",
+        "Scenario assumption",
+        "Expert-validated information"
+      ],
+      "title": "Source Type",
+      "type": "string"
+    },
+    "evidence_status": {
+      "default": "synthetic_pilot",
+      "title": "Evidence Status",
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "default": true,
+      "title": "Synthetic Flag",
+      "type": "boolean"
+    },
+    "observation_date": {
+      "title": "Observation Date",
+      "type": "string"
+    },
+    "geographical_scope": {
+      "title": "Geographical Scope",
+      "type": "string"
+    },
+    "validation_status": {
+      "default": "validated",
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "data_quality_status": {
+      "default": "pass",
+      "title": "Data Quality Status",
+      "type": "string"
+    },
+    "legal_reference_id": {
+      "title": "Legal Reference Id",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    },
+    "service_type": {
+      "title": "Service Type",
+      "type": "string"
+    },
+    "youth_operated_flag": {
+      "title": "Youth Operated Flag",
+      "type": "boolean"
+    },
+    "rental_fee_idr": {
+      "minimum": 0,
+      "title": "Rental Fee Idr",
+      "type": "integer"
+    },
+    "downtime_days": {
+      "minimum": 0,
+      "title": "Downtime Days",
+      "type": "number"
+    }
+  },
+  "required": [
+    "record_id",
+    "community_id",
+    "scenario_id",
+    "apiary_id",
+    "hive_id",
+    "bee_species_id",
+    "product_batch_id",
+    "observation_date",
+    "geographical_scope",
+    "legal_reference_id",
+    "created_at",
+    "updated_at",
+    "service_type",
+    "youth_operated_flag",
+    "rental_fee_idr",
+    "downtime_days"
+  ],
+  "title": "EquipmentServiceScenario",
+  "type": "object"
+}

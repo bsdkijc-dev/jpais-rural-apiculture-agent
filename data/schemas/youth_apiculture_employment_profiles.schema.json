@@ -1,0 +1,150 @@
+{
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "community_id": {
+      "title": "Community Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "apiary_id": {
+      "title": "Apiary Id",
+      "type": "string"
+    },
+    "hive_id": {
+      "title": "Hive Id",
+      "type": "string"
+    },
+    "bee_species_id": {
+      "title": "Bee Species Id",
+      "type": "string"
+    },
+    "product_batch_id": {
+      "title": "Product Batch Id",
+      "type": "string"
+    },
+    "source_type": {
+      "default": "Synthetic",
+      "enum": [
+        "Synthetic",
+        "Official published information",
+        "Verified field observation",
+        "Laboratory result",
+        "Modelled estimate",
+        "Scenario assumption",
+        "Expert-validated information"
+      ],
+      "title": "Source Type",
+      "type": "string"
+    },
+    "evidence_status": {
+      "default": "synthetic_pilot",
+      "title": "Evidence Status",
+      "type": "string"
+    },
+    "synthetic_flag": {
+      "default": true,
+      "title": "Synthetic Flag",
+      "type": "boolean"
+    },
+    "observation_date": {
+      "title": "Observation Date",
+      "type": "string"
+    },
+    "geographical_scope": {
+      "title": "Geographical Scope",
+      "type": "string"
+    },
+    "validation_status": {
+      "default": "validated",
+      "title": "Validation Status",
+      "type": "string"
+    },
+    "data_quality_status": {
+      "default": "pass",
+      "title": "Data Quality Status",
+      "type": "string"
+    },
+    "legal_reference_id": {
+      "title": "Legal Reference Id",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    },
+    "role_id": {
+      "title": "Role Id",
+      "type": "string"
+    },
+    "role_title": {
+      "title": "Role Title",
+      "type": "string"
+    },
+    "paid_work_flag": {
+      "default": true,
+      "title": "Paid Work Flag",
+      "type": "boolean"
+    },
+    "monthly_wage_idr": {
+      "minimum": 0,
+      "title": "Monthly Wage Idr",
+      "type": "integer"
+    },
+    "workdays_per_month": {
+      "maximum": 31,
+      "minimum": 1,
+      "title": "Workdays Per Month",
+      "type": "integer"
+    },
+    "land_ownership_required": {
+      "default": false,
+      "title": "Land Ownership Required",
+      "type": "boolean"
+    },
+    "women_accessible": {
+      "default": true,
+      "title": "Women Accessible",
+      "type": "boolean"
+    },
+    "disability_accessible": {
+      "default": true,
+      "title": "Disability Accessible",
+      "type": "boolean"
+    },
+    "ppe_provided": {
+      "default": true,
+      "title": "Ppe Provided",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "community_id",
+    "scenario_id",
+    "apiary_id",
+    "hive_id",
+    "bee_species_id",
+    "product_batch_id",
+    "observation_date",
+    "geographical_scope",
+    "legal_reference_id",
+    "created_at",
+    "updated_at",
+    "role_id",
+    "role_title",
+    "monthly_wage_idr",
+    "workdays_per_month"
+  ],
+  "title": "YouthApicultureEmploymentProfile",
+  "type": "object"
+}
